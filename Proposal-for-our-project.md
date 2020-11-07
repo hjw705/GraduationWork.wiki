@@ -1,1 +1,1 @@
-Welcome to the GraduationWork wiki!
+[Our proposal!!](https://github.com/kkkdy/Dogji/wiki/Proposal)
