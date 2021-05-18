@@ -1,5 +1,5 @@
 We use **"cycleGAN"** to implement dogji.
-So, in this page, we explain about cycleGAN.
+So, in this page, we explain about GAN first.
 
 # What is GAN?
 ## GAN : ‘Generative Adversarial Network’
