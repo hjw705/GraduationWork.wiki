@@ -11,10 +11,25 @@ So, in this page, we explain about cycleGAN.
 
 # GAN examples
 ### DCGAN : Deep Convolutional GAN
+_Characteristics of DCGAN_
+**1. Use "Convolution" and "Transposed Convolution(Fractional-Strided Convolution)" for generating Network**
+: This means that DCGAN excludes pooling layer for remaining location information of image to generate new image.
+
+**2. Use "Batch normalization"**
+: It serves to adjust the mean and variance when the input data distribution of layers is skewed. This plays an important role in helping learning to be stable by making back-propagation easily transmitted to each layer.
+
+**3. Through experiments, use efficient optimization technology and layer for each section**
+: ReLU was used for all layers of the generator, and LeakyReLU for all layers of the discriminator.
+
 
 ### cGAN : Conditional GAN
- 
+This model is used when we want to transform existing images into images in other areas. 
+For example, color a sketch, make a black-and-white photo into a color, or change a day photo into a night photo, etc.
 
+**Input value**
+: While the constructor of a conventional GAN receives a random vector as input, the constructor of cGAN receives the image to be transformed**** as input. The constructor then outputs a modified image that fits the input image.
+
+2. 
 # GAN's limitations
 ### 1. Mode Collapse
 : For GAN learning to work well, similar levels of generator and discriminator must evolve little by little together. But if one side becomes too powerful, this relationship breaks down and GAN's learning doesn't take place.
