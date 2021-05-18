@@ -4,17 +4,17 @@ So, in this page, we explain about cycleGAN.
 # What is GAN?
 ## GAN : ‘Generative Adversarial Network’
 
-1. 'Generative' means the generation model of the GAN. A generative model is a model that produces a **plausible fake.**
-1. 'Adversarial' means that GAN advances **two models competing against each other in adversarial.**
+1. **'Generative'** means the generation model of the GAN. A generative model is a model that produces a **plausible fake.**
+1. **'Adversarial'** means that GAN advances **two models competing against each other in adversarial.**
 : The purpose of the "generator" is to deceive the discriminator by creating plausible fake data, and the purpose of the discriminator is to distinguish between fake and real data created by the generator. By learning the two together, you can get a generator that creates a fake that is indistinguishable from the real thing. **This is the core idea of GAN: Adversarial Training.**
-1. 'Network' means that this model is made of either **Artificial Neural Network or Deep Learning.**
+1. **'Network'** means that this model is made of either **Artificial Neural Network or Deep Learning.**
 
 <img src="https://user-images.githubusercontent.com/64125735/118679989-55610380-b839-11eb-91a1-9e6fde734f33.png" width = "40%">
 <img src="https://user-images.githubusercontent.com/64125735/118679916-44b08d80-b839-11eb-8035-105734deb471.png" width = "40%">
 
 
 # GAN examples
-### DCGAN : Deep Convolutional GAN
+### 1. DCGAN : Deep Convolutional GAN
 ![DCGAN](https://user-images.githubusercontent.com/64125735/118680100-69a50080-b839-11eb-86e6-1d86af1d03de.png)
 _Characteristics of DCGAN_
 
@@ -29,7 +29,7 @@ _Characteristics of DCGAN_
 
 ![DCGAN result](https://user-images.githubusercontent.com/64125735/118680117-6b6ec400-b839-11eb-8d9d-d811f21141e8.png)
 
-### cGAN : Conditional GAN
+### 2. cGAN : Conditional GAN
 ![cGAN](https://user-images.githubusercontent.com/64125735/118680127-6d388780-b839-11eb-8f2b-74b2e6d298a9.png)
 
 This model is used when we want to transform existing images into images in other areas. 
