@@ -10,15 +10,15 @@ So, in this page, we explain about cycleGAN.
 1. 'Network' means that this model is made of either **Artificial Neural Network or Deep Learning.**
 
 # GAN examples
-## DCGAN : Deep Convolutional GAN
+### DCGAN : Deep Convolutional GAN
 
-## cGAN : Conditional GAN
+### cGAN : Conditional GAN
  
 
 # GAN's limitations
-## 1. Mode Collapse
+### 1. Mode Collapse
 : For GAN learning to work well, similar levels of generator and discriminator must evolve little by little together. But if one side becomes too powerful, this relationship breaks down and GAN's learning doesn't take place.
-## 2. Difficult to generate "text"
+### 2. Difficult to generate "text"
 : Although there are many success stories of GAN in the field of image and audio, it is difficult to find success stories of GAN in the problem of generating natural languages such as English and Korean. This is because "text" data is not continuous like image data.
 
 Reference : https://dreamgonfly.github.io/blog/gan-explained/
