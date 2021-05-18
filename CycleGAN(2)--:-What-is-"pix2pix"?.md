@@ -23,5 +23,5 @@ They explain that the loss function of G is not always a fixed formula, but rath
 
 
 ### pix2pix limitation
-**: training data must exist as a pair.**
-While it is easy to configure a training dataset to replace black-and-white photographs with color photographs, it is practically impossible to configure a dataset to replace artists' paintings with real images. **In order to overcome these limitations, cycle GAN came out.**
+** * training data must exist as a pair.**
+: While it is easy to configure a training dataset to replace black-and-white photographs with color photographs, it is practically impossible to configure a dataset to replace artists' paintings with real images. **In order to overcome these limitations, cycle GAN came out.**
