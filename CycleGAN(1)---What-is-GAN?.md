@@ -2,7 +2,7 @@ We use **"cycleGAN"** to implement dogji.
 So, in this page, we explain about cycleGAN.
 
 # What is GAN?
-GAN : ‘Generative Adversarial Network’
+## GAN : ‘Generative Adversarial Network’
 
 1. 'Generative' means the generation model of the GAN. A generative model is a model that produces a **plausible fake.**
 1. 'Adversarial' means that GAN advances **two models competing against each other in adversarial.**
