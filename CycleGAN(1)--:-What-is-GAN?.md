@@ -9,8 +9,8 @@ So, in this page, we explain about cycleGAN.
 : The purpose of the "generator" is to deceive the discriminator by creating plausible fake data, and the purpose of the discriminator is to distinguish between fake and real data created by the generator. By learning the two together, you can get a generator that creates a fake that is indistinguishable from the real thing. **This is the core idea of GAN: Adversarial Training.**
 1. 'Network' means that this model is made of either **Artificial Neural Network or Deep Learning.**
 
-<img src="https://user-images.githubusercontent.com/64125735/118679989-55610380-b839-11eb-91a1-9e6fde734f33.png" width = "30%">
-<img src="https://user-images.githubusercontent.com/64125735/118679916-44b08d80-b839-11eb-8035-105734deb471.png" width = "30%">
+<img src="https://user-images.githubusercontent.com/64125735/118679989-55610380-b839-11eb-91a1-9e6fde734f33.png" width = "40%">
+<img src="https://user-images.githubusercontent.com/64125735/118679916-44b08d80-b839-11eb-8035-105734deb471.png" width = "40%">
 
 
 # GAN examples
