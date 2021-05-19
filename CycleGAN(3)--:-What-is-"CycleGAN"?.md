@@ -42,3 +42,5 @@ They use neural style transfer and the architecture that is used for super-resol
 
 # CycleGAN architecture using our own result
 <img width="1521" alt="our result architecture" src="https://user-images.githubusercontent.com/64125735/118865506-f7f1b300-b91b-11eb-9a5b-739bced6e459.png">
+
+Reference : https://comlini8-8.tistory.com/9
