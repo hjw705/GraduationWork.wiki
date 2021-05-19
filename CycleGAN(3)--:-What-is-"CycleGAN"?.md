@@ -35,8 +35,8 @@ They use neural style transfer and the architecture that is used for super-resol
 5. 128*128 image = 6 blocks / 256*256(includes over resolution) = 9 blocks
 
 # Result of own author of cycleGAN
-<img width="350" height = "40%" alt="result1" src="https://user-images.githubusercontent.com/64125735/118809173-3b7cfa80-b8e5-11eb-9e76-7b02e0fec873.png">
-<img width="350" height = "80%" alt="result2" src="https://user-images.githubusercontent.com/64125735/118809168-39b33700-b8e5-11eb-8c21-41145897e9a1.png" width = "50%">
+<img width="330" height = "40%" alt="result1" src="https://user-images.githubusercontent.com/64125735/118809173-3b7cfa80-b8e5-11eb-9e76-7b02e0fec873.png">
+<img width="330" alt="result2" src="https://user-images.githubusercontent.com/64125735/118809168-39b33700-b8e5-11eb-8c21-41145897e9a1.png" width = "50%">
 <img width="583" alt="result3" src="https://user-images.githubusercontent.com/64125735/118809150-34ee8300-b8e5-11eb-9999-2bb611ea4041.png">
 <img width="583" alt="result4" src="https://user-images.githubusercontent.com/64125735/118809122-2a33ee00-b8e5-11eb-8b18-0ab306e3b340.png" width = " 40%">
 
