@@ -37,8 +37,8 @@ They use neural style transfer and the architecture that is used for super-resol
 # Result of own author of cycleGAN
 <img width="300" height = "40%" alt="result1" src="https://user-images.githubusercontent.com/64125735/118809173-3b7cfa80-b8e5-11eb-9e76-7b02e0fec873.png">
 <img width="300" height = "40%" alt="result2" src="https://user-images.githubusercontent.com/64125735/118809168-39b33700-b8e5-11eb-8c21-41145897e9a1.png" width = "50%">
-<img width="583" alt="result3" src="https://user-images.githubusercontent.com/64125735/118809150-34ee8300-b8e5-11eb-9999-2bb611ea4041.png">
-<img width="583" alt="result4" src="https://user-images.githubusercontent.com/64125735/118809122-2a33ee00-b8e5-11eb-8b18-0ab306e3b340.png" width = " 40%">
+<img width="550" alt="result3" src="https://user-images.githubusercontent.com/64125735/118809150-34ee8300-b8e5-11eb-9999-2bb611ea4041.png">
+<img width="550" alt="result4" src="https://user-images.githubusercontent.com/64125735/118809122-2a33ee00-b8e5-11eb-8b18-0ab306e3b340.png" width = " 40%">
 
 # CycleGAN architecture using our own result
 <img width="1521" alt="our result architecture" src="https://user-images.githubusercontent.com/64125735/118865506-f7f1b300-b91b-11eb-9a5b-739bced6e459.png">
