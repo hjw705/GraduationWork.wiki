@@ -14,10 +14,10 @@ In other words, it is not just mapping from the x domain to the y domain, but co
 # What is cycleGAN?
 To improve the mode-collapse problem, cycleGAN applies two loss functions.
 
-### "adversarial loss"
+### 1) adversarial loss
 <img width="604" alt="adversarial loss" src="https://user-images.githubusercontent.com/64125735/118807718-9f062880-b8e3-11eb-9072-f33e56f0eddc.png">
 
-### "cycle consistency loss"
+### 2) cycle consistency loss
 <img width="604" alt="cycle consistency loss" src="https://user-images.githubusercontent.com/64125735/118807707-9ca3ce80-b8e3-11eb-821c-ae6a3490dd1b.png">
 This loss function is added to reduce the space of possible mapping functions.
 Thanks to this loss function, compared to pix2pix, cycleGAN improved the performance.
@@ -26,3 +26,18 @@ Thanks to this loss function, compared to pix2pix, cycleGAN improved the perform
 <img width="604" alt="final objective function" src="https://user-images.githubusercontent.com/64125735/118808130-19cf4380-b8e4-11eb-91b9-c327b198d38f.png">
 
 ## Network architecture
+They use neural style transfer and the architecture that is used for super-resolution(SR) as generative model.
+
+1. Two stride-2 convolutions
+2. Several residual blocks ( shortcut, skip connection )
+3. Two factionally strided convolutions
+4. instance normalization
+5. 128*128 image = 6 blocks / 256*256(includes over resolution) = 9 blocks
+
+# Result of own author of cycleGAN
+<img width="604" alt="result1" src="https://user-images.githubusercontent.com/64125735/118809173-3b7cfa80-b8e5-11eb-9e76-7b02e0fec873.png" width = "50%">
+<img width="562" alt="result2" src="https://user-images.githubusercontent.com/64125735/118809168-39b33700-b8e5-11eb-8c21-41145897e9a1.png" width = "50%">
+<img width="583" alt="result3" src="https://user-images.githubusercontent.com/64125735/118809150-34ee8300-b8e5-11eb-9999-2bb611ea4041.png">
+<img width="583" alt="result4" src="https://user-images.githubusercontent.com/64125735/118809122-2a33ee00-b8e5-11eb-8b18-0ab306e3b340.png">
+
+
