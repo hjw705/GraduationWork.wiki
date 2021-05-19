@@ -20,6 +20,7 @@ This two component is are in a competitive. ( Core idea of GAN )
 -D (Discriminator) function
 
 : If result is close to zero(0), discriminator thinks this image is real.
+
   If result is close to one(1), discriminator thinks this image is fake.
 
 ### GAN result 
