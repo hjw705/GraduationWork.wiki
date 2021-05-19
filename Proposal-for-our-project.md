@@ -1,4 +1,5 @@
-[Our proposal!!](https://github.com/kkkdy/Dogji/wiki/Proposal)
+First page
+: [Our proposal!!](https://github.com/kkkdy/Dogji/wiki/Proposal)
 
 ## Project Title 
 > Dog + Emoji = **Dogji**
