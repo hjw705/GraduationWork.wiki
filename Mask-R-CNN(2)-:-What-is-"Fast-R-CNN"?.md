@@ -42,4 +42,6 @@ End-to-end learning process of Fast R-CNN:
 
 ## Problem
 ![runningtime](https://user-images.githubusercontent.com/63892688/119297544-23ff9200-bc96-11eb-913a-f7e572fdad3f.png)   
-Looking at the graph above, we can see that the speed difference between R-CNN and Fast R-CNN is significant. It has been relatively faster by about 10x for learning and 20x for testing. **However, it is important to note that the region proposal extraction time (Selective search time) accounts for most of the test time.** Because Selective search takes a lot of time to calculate using CPU.
+Looking at the graph above, we can see that the speed difference between R-CNN and Fast R-CNN is significant. It has been relatively faster by about 10x for learning and 20x for testing. **However, it is important to note that the region proposal extraction time (Selective search time) accounts for most of the test time.** Because Selective search takes a lot of time to calculate using CPU.   
+   
+> Referance : https://blog.lunit.io/2017/06/01/r-cnns-tutorial/
