@@ -1,4 +1,4 @@
-Among the Weakness of R-CNN described earlier, **Fast R-CNN** has come out to improve **'speed'**.
+Among the Weakness of R-CNN described earlier, **Fast R-CNN** has come out to **improve 'speed'**.
 
 # What is Fast R-CNN?
 ## R-CNN vs Fast R-CNN
