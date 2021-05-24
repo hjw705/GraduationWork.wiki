@@ -1,0 +1,27 @@
+If the main task of R-CNN, Fast R-CNN, and Faster R-CNN introduced so far was object detection, the main task of Mask R-CNN is **instance segmentation**.   
+# What is "Mask R-CNN"?
+## Mask R-CNN   
+![MaskRCNN](https://user-images.githubusercontent.com/63892688/119306212-d0e10b80-bca4-11eb-90ee-40238485bf42.png)   
+Mask R-CNN has a structure that added a **classification branch** that predicts the class of an object for RoI (Region of Interest) obtained from the RPN of Faster R-CNN, and a **mask branch** that predicts the segmentation mask parallel to the bbox regression branch that performs the bounding box regression. A mask branch is a form in which a small sized **FCN (Fully Convolutional Network)** is added to each RoI. In order to perform segmentation tasks more effectively, we also added a **RoIAlign layer** that preserves the spatial location of objects.
+
+## FCN : Fully convolutional network (mask branch)   
+Semantic Segmentation extracts a part of an image and classifies which class the pixel of this part belongs to (sliding window). However, if the image is divided into small areas like this, the computational amount increases, and efficiency decreases. A technique for solving such a problem is FCN(Fully Convolutional Network).   
+   
+In general, it consists of four steps:   
+![FCN](https://user-images.githubusercontent.com/63892688/119308075-8f059480-bca7-11eb-9965-0a4850264ae7.png)   
+   
+1. **Convolutionalization**   
+    The existing CNN model has two drawbacks.
+    1. Loses the spatial/location information of the image.    
+    2. the size of the input image is fixed.
+
+    As a method to solve this problem, **the FC layer is converted into a convolutional layer.** Through this, the location information of the input image can be maintained until the end. Also, since all networks are composed of convolutional networks, the size of the input image is not limited.
+
+2. **Upsampling**   
+    Convolutionalization has a problem that the size of the feature map decreases and the thickness becomes thicker as it is downsampled through the convolutional layer. So you have to go through the upsampling process.   
+There are various methods of upsampling such as **Bilinear Interpolation**, **Unpooling**, and **Transposed Convolution**.
+
+3. **Skip architecture (Skip layer)**   
+    After the above two processes, the feature map is fundamentally too small to still have rough information. Therefore, Skip architecture is used to **combine semantic information from deep layers with apparent information from shallow layers.**
+
+## RoI align   
