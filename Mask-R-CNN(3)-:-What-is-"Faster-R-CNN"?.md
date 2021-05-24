@@ -1,7 +1,7 @@
 Thus, **Faster R-CNN** improves the inefficiency of the algorithm by **performing Region proposition within the Neural Network (using GPU).**
 
 # What is Faster R-CNN?
-# Faster R-CNN Architerture
+# Faster R-CNN Architecture
 ![FasterRCNN](https://user-images.githubusercontent.com/63892688/119299892-c15cc500-bc9a-11eb-8f04-7382bb8bb3d2.png)   
 Faster R-CNN creates faster and more accurate region proposals by designing a **Region Proposal Network (RPN)** that can generate region proposals inside CNNs.
 
@@ -30,4 +30,6 @@ Faster R-CNN is trained using **Alternating Training**.
 
 # R-CNN vs Fast R-CNN vs Faster R-CNN   
 ![performance](https://user-images.githubusercontent.com/63892688/119303185-48606c00-bca0-11eb-88d7-ff912d55c068.png)   
-According to the table above, not only speed but also performance can be improved at the same time.
+According to the table above, speed and performance can be improved at the same time.
+   
+> Reference : Kaiming He, Georgia Gkioxari, Piotr Dollár, Ross Girshick. Mask R-CNN. 2017
