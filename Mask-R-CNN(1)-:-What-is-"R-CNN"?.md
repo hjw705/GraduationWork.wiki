@@ -13,7 +13,7 @@ R-CNN can be divided into three processes.
 ## R-CNN Architecture
 ![RCNN2](https://user-images.githubusercontent.com/63892688/119289671-fc083280-bc85-11eb-9a8f-b83ec43482e6.png)
 
-## R-CNN Weakness
+## Weakness
 Since CNN operations are required by the number of region proposals per image, the inference rate is very slow, and the learning process must go through multiple stages in a complex manner.   
    
 > Reference : R. Girshick, J. Donahue, T. Darrell, and J. Malik. Rich feature hierarchies for accurate object detection and semantic segmentation. In CVPR, 2014.
