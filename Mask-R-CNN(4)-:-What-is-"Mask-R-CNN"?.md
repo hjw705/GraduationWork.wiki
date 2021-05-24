@@ -18,10 +18,30 @@ In general, it consists of four steps:
     As a method to solve this problem, **the FC layer is converted into a convolutional layer.** Through this, the location information of the input image can be maintained until the end. Also, since all networks are composed of convolutional networks, the size of the input image is not limited.
 
 2. **Upsampling**   
-    Convolutionalization has a problem that the size of the feature map decreases and the thickness becomes thicker as it is downsampled through the convolutional layer. So you have to go through the upsampling process.   
+    Convolutionalization has a problem in that the size of the feature map decreases and the thickness becomes thicker as it is downsampled through the convolutional layer. So you have to go through the upsampling process.   
 There are various methods of upsampling such as **Bilinear Interpolation**, **Unpooling**, and **Transposed Convolution**.
 
 3. **Skip architecture (Skip layer)**   
     After the above two processes, the feature map is fundamentally too small to still have rough information. Therefore, Skip architecture is used to **combine semantic information from deep layers with apparent information from shallow layers.**
 
 ## RoI align   
+RoI pooling:   
+![roipooling](https://user-images.githubusercontent.com/63892688/119392990-64e5be00-bd0b-11eb-8b06-bc151e3e1889.PNG)   
+
+RoI align:   
+![roialign](https://user-images.githubusercontent.com/63892688/119393109-7cbd4200-bd0b-11eb-8804-4afa50b2b545.PNG)   
+
+Before entering the FCN, RoI pooling is performed. In the RoI pooling, all values ​​are not reflected, resulting in an error in pixel values. Therefore, RoI align is used to improve performance.
+
+## Mask R-CNN Loss Function   
+![maskRCNN_loss](https://user-images.githubusercontent.com/63892688/119393779-5a77f400-bd0c-11eb-8c32-509d703c052e.png)
+
+> Lcls : Softmax Cross Entropy (loss of classification)   
+> Lbox : bbox regression   
+> Lmask : Binary Cross Entropy   
+
+## Result of Mask R-CNN   
+![maskRCNN_result](https://user-images.githubusercontent.com/63892688/119393855-767b9580-bd0c-11eb-8a22-6374aaa4e1c5.png)
+
+## Network Structures Comparison   
+![network_comp](https://user-images.githubusercontent.com/63892688/119394007-aa56bb00-bd0c-11eb-96c2-de255722ed1f.png)
