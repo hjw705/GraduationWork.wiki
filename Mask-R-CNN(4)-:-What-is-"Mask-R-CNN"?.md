@@ -46,5 +46,9 @@ Before entering the FCN, RoI pooling is performed. In the RoI pooling, all value
 ## Network Structures Comparison   
 ![network_comp](https://user-images.githubusercontent.com/63892688/119394007-aa56bb00-bd0c-11eb-96c2-de255722ed1f.png)
 
+## Mask R-CNN architecture using our own result   
+![KakaoTalk_20210525_040153475](https://user-images.githubusercontent.com/63892688/119396069-58fbfb00-bd0f-11eb-8fe7-ee2de0334952.png)
+![KakaoTalk_20210525_040128387](https://user-images.githubusercontent.com/63892688/119396071-5a2d2800-bd0f-11eb-9122-fa266fcf91f7.png)
+
 > Reference : J. Long, E. Shelhamer, and T. Darrell. Fully convolutional networks for semantic segmentation. In CVPR, 2015   
 > https://mylifemystudy.tistory.com/82
